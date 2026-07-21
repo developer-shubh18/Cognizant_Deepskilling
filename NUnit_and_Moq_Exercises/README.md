@@ -1,5 +1,7 @@
 # NUnit & Moq Exercises (Cognizant Deepskilling)
 
+> Owner: Shubham Kumar
+
 Solutions to the hands-on exercises from `Deepskilling/NUnit and Moq/`. Each
 folder is a self-contained pair of SDK-style .NET projects: `<Lib>` (the
 source/class library under test) and `<Lib>.Tests` (the NUnit test project).

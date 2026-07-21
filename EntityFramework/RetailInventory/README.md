@@ -1,5 +1,7 @@
 # EF Core 8.0 Retail Inventory - Hands-On Labs
 
+> Owner: Shubham Kumar
+
 One evolving console app that implements all 15 labs from `EF Core 8.0 HOL.pdf`,
 since the labs build on the same `RetailInventory` project rather than being
 independent exercises. The **final** schema (with `StockQuantity`, `ProductDetail`,
