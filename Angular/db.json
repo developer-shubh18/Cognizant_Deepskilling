@@ -1,0 +1,152 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "code": "CS101",
+      "title": "Introduction to Computer Science",
+      "name": "Introduction to Computer Science",
+      "department": "Computer Science",
+      "instructor": "Dr. Alan Turing",
+      "credits": 4,
+      "capacity": 30,
+      "enrolledCount": 24,
+      "level": "Beginner",
+      "schedule": "Mon/Wed 09:00 - 10:30 AM",
+      "description": "Fundamental concepts of programming, algorithms, and computational thinking using modern languages.",
+      "gradeStatus": "passed"
+    },
+    {
+      "id": 2,
+      "code": "DS201",
+      "title": "Data Structures & Algorithms",
+      "name": "Data Structures & Algorithms",
+      "department": "Data Science",
+      "instructor": "Prof. Donald Knuth",
+      "credits": 3,
+      "capacity": 25,
+      "enrolledCount": 25,
+      "level": "Intermediate",
+      "schedule": "Tue/Thu 11:00 AM - 12:30 PM",
+      "description": "In-depth exploration of arrays, trees, graphs, sorting, searching, and algorithmic time complexity analysis.",
+      "gradeStatus": "passed"
+    },
+    {
+      "id": 3,
+      "code": "SE305",
+      "title": "Enterprise Software Architecture",
+      "name": "Enterprise Software Architecture",
+      "department": "Software Engineering",
+      "instructor": "Dr. Martin Fowler",
+      "credits": 4,
+      "capacity": 20,
+      "enrolledCount": 14,
+      "level": "Advanced",
+      "schedule": "Mon/Wed 02:00 - 03:30 PM",
+      "description": "Design patterns, microservices, cloud-native deployments, domain-driven design, and scalable system design.",
+      "gradeStatus": "pending"
+    },
+    {
+      "id": 4,
+      "code": "CYB401",
+      "title": "Cybersecurity Fundamentals",
+      "name": "Cybersecurity Fundamentals",
+      "department": "Cybersecurity",
+      "instructor": "Prof. Grace Hopper",
+      "credits": 3,
+      "capacity": 25,
+      "enrolledCount": 18,
+      "level": "Intermediate",
+      "schedule": "Fri 09:00 AM - 12:00 PM",
+      "description": "Network security, cryptography, threat modeling, ethical hacking, and secure application coding practices.",
+      "gradeStatus": "passed"
+    },
+    {
+      "id": 5,
+      "code": "AI502",
+      "title": "Artificial Intelligence & Neural Nets",
+      "name": "Artificial Intelligence & Neural Nets",
+      "department": "Artificial Intelligence",
+      "instructor": "Dr. Geoffrey Hinton",
+      "credits": 4,
+      "capacity": 15,
+      "enrolledCount": 12,
+      "level": "Advanced",
+      "schedule": "Tue/Thu 03:30 - 05:00 PM",
+      "description": "Machine learning models, deep neural networks, computer vision, natural language processing, and LLMs.",
+      "gradeStatus": "failed"
+    }
+  ],
+  "students": [
+    {
+      "id": 101,
+      "name": "Sarah Jenkins",
+      "email": "sarah.jenkins@university.edu",
+      "department": "Computer Science",
+      "gpa": 3.92,
+      "academicStatus": "Active",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
+      "enrolledCourseIds": [1, 2, 3],
+      "bio": "Passionate full-stack student focused on distributed cloud architectures."
+    },
+    {
+      "id": 102,
+      "name": "Marcus Vance",
+      "email": "marcus.vance@university.edu",
+      "department": "Data Science",
+      "gpa": 3.75,
+      "academicStatus": "Active",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Marcus",
+      "enrolledCourseIds": [2, 4],
+      "bio": "Aspiring data scientist researching neural networks and automated analytics."
+    },
+    {
+      "id": 103,
+      "name": "Elena Rostova",
+      "email": "elena.rostova@university.edu",
+      "department": "Cybersecurity",
+      "gpa": 3.45,
+      "academicStatus": "Active",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Elena",
+      "enrolledCourseIds": [4],
+      "bio": "Security enthusiast analyzing web app vulnerabilities and penetration testing."
+    },
+    {
+      "id": 104,
+      "name": "David Chen",
+      "email": "david.chen@university.edu",
+      "department": "Software Engineering",
+      "gpa": 3.88,
+      "academicStatus": "Active",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=David",
+      "enrolledCourseIds": [1, 3],
+      "bio": "Software architecture student building high-performance APIs."
+    },
+    {
+      "id": 105,
+      "name": "Aisha Patel",
+      "email": "aisha.patel@university.edu",
+      "department": "Artificial Intelligence",
+      "gpa": 3.98,
+      "academicStatus": "Active",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aisha",
+      "enrolledCourseIds": [5],
+      "bio": "AI researcher specializing in deep learning algorithms and LLMs."
+    },
+    {
+      "id": 106,
+      "name": "Liam O'Connor",
+      "email": "liam.oconnor@university.edu",
+      "department": "Computer Science",
+      "gpa": 2.4,
+      "academicStatus": "Probation",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Liam",
+      "enrolledCourseIds": [1],
+      "bio": "Computer science major working to boost academic performance."
+    }
+  ],
+  "enrollments": [
+    { "id": 1, "studentId": 101, "courseId": 1, "enrollmentDate": "2026-01-15" },
+    { "id": 2, "studentId": 101, "courseId": 2, "enrollmentDate": "2026-01-16" },
+    { "id": 3, "studentId": 102, "courseId": 2, "enrollmentDate": "2026-01-17" }
+  ]
+}

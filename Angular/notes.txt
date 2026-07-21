@@ -1,0 +1,34 @@
+========================================================================
+Digital Nurture 5.0 - Student Course Portal (Angular v20.0)
+Hands-On 1 Task 1: Angular Project File Structure & Budget Notes
+========================================================================
+
+1. angular.json:
+   The workspace configuration file containing build, serve, test, and asset configuration options for the Angular CLI.
+
+2. tsconfig.json:
+   The root TypeScript configuration file specifying compiler options, target JavaScript version, and workspace-wide path mappings.
+
+3. tsconfig.app.json:
+   Application-specific TypeScript configuration extending tsconfig.json, listing included TypeScript files for browser compilation.
+
+4. package.json:
+   npm package descriptor listing project metadata, scripts (start, build, test), framework dependencies, and devDependencies.
+
+5. src/main.ts:
+   The main application entry point that bootstraps the standalone AppComponent with application routes and providers.
+
+6. src/app/app.config.ts:
+   The root standalone application configuration declaring root providers (Router, HttpClient, Interceptors) instead of traditional NgModules.
+
+7. src/app/app.component.ts:
+   The root Angular standalone component hosting the navbar, router-outlet, global toast notifications, and main layout structure.
+
+8. src/index.html:
+   The primary HTML page hosting the application root element (<app-root>) and global HTML head metadata and font links.
+
+========================================================================
+Budget Configuration Notes (architect > build > configurations > production):
+========================================================================
+- maximumWarning (500kB): Triggers a build warning if the initial JavaScript/CSS bundle size exceeds 500 Kilobytes.
+- maximumError (1MB): Fails the production build process completely if the initial bundle size exceeds 1 Megabyte, enforcing bundle size discipline.
